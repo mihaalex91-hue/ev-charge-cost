@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Electric car cost per mile in the UK: home, public and vs petrol (2026)</title><meta name="description" content="An electric car costs about 2p a mile on an overnight EV tariff, 8–10p on the price cap and 15–23p at public chargers. Petrol costs about 18p. Real figures for popular cars.">
+<link rel="canonical" href="https://evchargecost.co.uk/guides/cost-per-mile-electric-car/"><meta property="og:title" content="Electric car cost per mile in the UK: home, public and vs petrol (2026)"><meta property="og:description" content="An electric car costs about 2p a mile on an overnight EV tariff, 8–10p on the price cap and 15–23p at public chargers. Petrol costs about 18p. Real figures for popular cars."><meta property="og:type" content="article"><meta property="og:url" content="https://evchargecost.co.uk/guides/cost-per-mile-electric-car/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#F6F7F5;--surface:#FFFFFF;--ink:#16211C;--ink-soft:#4E5C56;--line:#D9DED9;--night:#0E2A3A;--night-ink:#EAF2F6;--night-soft:#9DB5C3;--amber:#F2B84B;--green:#1E9E6A;--red:#C8553D;--focus:#1E9E6A;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1614;--surface:#182220;--ink:#E8EEEA;--ink-soft:#A6B4AD;--line:#2A3632;--night:#08202D}}
+:root[data-theme="dark"]{--bg:#0F1614;--surface:#182220;--ink:#E8EEEA;--ink-soft:#A6B4AD;--line:#2A3632;--night:#08202D}
+*,*::before,*::after{box-sizing:inherit}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.5;font-feature-settings:"tnum" 1}
+a{color:inherit}h1,h2,h3{margin:0;line-height:1.15;letter-spacing:-0.01em}h1{font-size:clamp(1.6rem,3.2vw,2.3rem);font-weight:700;max-width:26ch}h2{font-size:1.3rem;font-weight:600;margin-top:36px;margin-bottom:12px}h3{font-size:1.02rem;font-weight:600}p{margin:0 0 12px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav.top{display:flex;gap:18px;align-items:center;padding:16px 0;font-size:.92rem;border-bottom:1px solid var(--line)}nav.top a{text-decoration:none;color:var(--ink-soft)}nav.top a.brand{font-weight:700;color:var(--ink)}nav.top a:hover{color:var(--ink)}
+.crumbs{font-size:.82rem;color:var(--ink-soft);margin:18px 0 10px}.crumbs a{text-decoration:none}
+header.hero{padding:6px 0 18px}header.hero p.lead{color:var(--ink-soft);max-width:66ch;margin-top:10px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}.stat{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px}.stat b{display:block;font-size:1.35rem;font-weight:600}.stat span{font-size:.8rem;color:var(--ink-soft)}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.night{background:var(--night);color:var(--night-ink);border-radius:14px;padding:22px}.night .k{color:var(--night-soft);font-size:.85rem}.night b.big{font-size:2.2rem;font-weight:700;letter-spacing:-.02em}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 16px}@media (max-width:560px){.controls{grid-template-columns:1fr}}
+label{display:block;font-size:.85rem;color:var(--ink-soft);margin-bottom:6px}select,input[type=number]{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;height:44px}
+select:focus,input:focus,a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+table{width:100%;border-collapse:collapse;font-size:.95rem}th,td{text-align:left;padding:9px 8px;border-top:1px solid var(--line)}th{font-weight:600;font-size:.82rem;color:var(--ink-soft);border-top:0}td.num,th.num{text-align:right;white-space:nowrap}tr.sel td{font-weight:600}tr.cap td{color:var(--red)}
+.scroll{overflow-x:auto}
+.btn{display:inline-block;font:inherit;font-weight:600;padding:11px 16px;border-radius:9px;text-decoration:none;text-align:center;background:var(--ink);color:var(--bg);border:0;cursor:pointer}.btn.amber{background:var(--amber);color:#1B1B1B}.btn.quiet{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.prose{max-width:70ch}.prose p{margin-bottom:12px}.prose ul{padding-left:20px;margin:0 0 12px}
+details{border-top:1px solid var(--line);padding:12px 0}details:last-of-type{border-bottom:1px solid var(--line)}summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px}summary::after{content:"+";color:var(--ink-soft);font-weight:400}details[open] summary::after{content:"–"}details p{margin-top:10px;color:var(--ink-soft)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media (max-width:760px){.grid2{grid-template-columns:1fr}}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;text-decoration:none;display:block}.card b{display:block;margin-bottom:4px}.card span{font-size:.85rem;color:var(--ink-soft)}
+.links{display:flex;flex-wrap:wrap;gap:10px}.links a{font-size:.9rem;padding:8px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;background:var(--surface)}
+.checked{font-size:.82rem;color:var(--ink-soft);margin-top:10px}
+footer{margin:56px 0 40px;font-size:.85rem;color:var(--ink-soft)}footer p{max-width:80ch;margin-bottom:8px}
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Electric car cost per mile in the UK: home, public and vs petrol (2026)", "description": "An electric car costs about 2p a mile on an overnight EV tariff, 8–10p on the price cap and 15–23p at public chargers. Petrol costs about 18p. Real figures for popular cars.", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "author": {"@type": "Organization", "name": "EV Charge Cost"}, "mainEntityOfPage": "https://evchargecost.co.uk/guides/cost-per-mile-electric-car/"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the cost per mile of an electric car in the UK?", "acceptedAnswer": {"@type": "Answer", "text": "About 2p a mile charging overnight on an EV tariff, about 8.4p on the standard price cap (26.32p per kWh to 31 December 2026), and 10.4p from January on the new 32.69p cap. Public chargers cost 15p a mile on average slower chargers and 23p at rapid chargers."}}, {"@type": "Question", "name": "Is an electric car cheaper per mile than petrol?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, if you can charge at home. A petrol car doing 40 mpg costs about 18p a mile at 161.96p a litre. An EV on the price cap costs 8–10p and on an EV tariff about 2p. Only rapid public charging, at about 23p, is dearer than petrol."}}, {"@type": "Question", "name": "How do I work out my electric car's cost per mile?", "acceptedAnswer": {"@type": "Answer", "text": "Divide your car's miles per kWh into your rate per kWh, then add about 10% for charging losses. For 3.5 miles per kWh at 26.32p: 26.32 ÷ 0.9 ÷ 3.5 = 8.4p a mile."}}, {"@type": "Question", "name": "How many miles per kWh does an electric car do?", "acceptedAnswer": {"@type": "Answer", "text": "Most do 3 to 4.5 miles per kWh in mixed UK driving. Efficient cars such as the Tesla Model 3 manage about 4.6; larger SUVs about 3.4. Winter motorway driving can cut that by a quarter or more."}}, {"@type": "Question", "name": "Will the January price cap change raise my cost per mile?", "acceptedAnswer": {"@type": "Answer", "text": "If you are on a standard variable tariff, yes. Ofgem's cap rises to 32.69p per kWh from 1 January 2027, taking a typical EV from about 8.4p to 10.4p a mile. Fixed EV tariffs keep their rate until the fix ends."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://evchargecost.co.uk/"}, {"@type": "ListItem", "position": 2, "name": "Cost per mile", "item": "https://evchargecost.co.uk/guides/cost-per-mile-electric-car/"}]}]}</script><script src="/assets/consent.js"></script>
+</head>
+<body><div class="wrap">
+<nav class="top"><a class="brand" href="/">EV Charge Cost</a><a href="/">Calculator</a><a href="/cars/">Cars</a><a href="/tariffs/">Tariffs</a></nav>
+<div class="crumbs"><a href="/">Home</a> › Guides › Cost per mile</div>
+<header class="hero"><h1>How much does an electric car cost per mile?</h1>
+<p class="lead">Short answer: about 2p a mile on an overnight EV tariff, 8–10p on the standard price cap, and 15–23p at public chargers. A petrol car doing 40 mpg costs about 18p. Here is how to work out your own figure, with real numbers for popular cars.</p></header>
+<div class="stats"><div class="stat"><b>~2p</b><span>per mile, overnight EV tariff</span></div><div class="stat"><b>8.4p</b><span>per mile, price cap to 31 Dec</span></div><div class="stat"><b>10.4p</b><span>per mile, cap from 1 Jan 2027</span></div><div class="stat"><b>~18p</b><span>per mile, petrol at 40 mpg</span></div></div>
+
+<div class="prose">
+<h2>How to calculate cost per mile</h2>
+<p>You need two numbers: your car's efficiency in miles per kWh, and your price per kWh.</p>
+<p><strong>Cost per mile = rate per kWh ÷ 0.9 ÷ miles per kWh.</strong></p>
+<p>The ÷ 0.9 covers the roughly 10% lost as heat between the socket and the battery, which you pay for at the meter. Take a car doing 3.5 miles per kWh on the 26.32p price cap: 26.32 ÷ 0.9 ÷ 3.5 = 8.4p a mile. On a 6.66p overnight EV tariff the same car costs 2.1p.</p>
+<p>If you only know the car's consumption in Wh per mile (the number on most review sites), divide 1,000 by it to get miles per kWh. A car using 285 Wh per mile does 3.5 miles per kWh.</p>
+
+<h2>Cost per mile by how you charge</h2>
+<p>Here is the same 3.5 miles-per-kWh car across every way of charging, with petrol and diesel for comparison. The yearly column assumes 7,000 miles.</p>
+</div>
+<div class="panel scroll"><table><thead><tr><th>How you fuel up</th><th class="num">Rate</th><th class="num">Per mile</th><th class="num">Per year</th></tr></thead><tbody>
+<tr class="sel"><td>Home, EDF GoElectric / E.ON Next Drive, overnight</td><td class="num">6.5–6.66p/kWh</td><td class="num">2.1p</td><td class="num">£144–£148</td></tr>
+<tr><td>Home, Octopus Go, overnight</td><td class="num">9.4p/kWh</td><td class="num">3.0p</td><td class="num">£209</td></tr>
+<tr class="cap"><td>Home, price cap (to 31 Dec 2026)</td><td class="num">26.32p/kWh</td><td class="num">8.4p</td><td class="num">£585</td></tr>
+<tr class="cap"><td>Home, price cap (from 1 Jan 2027)</td><td class="num">32.69p/kWh</td><td class="num">10.4p</td><td class="num">£726</td></tr>
+<tr class="cap"><td>Public slower chargers (3–49 kW)</td><td class="num">54p/kWh</td><td class="num">15.4p</td><td class="num">£1,080</td></tr>
+<tr class="cap"><td>Public rapid and ultra-rapid (50 kW+)</td><td class="num">82p/kWh</td><td class="num">23.4p</td><td class="num">£1,640</td></tr>
+<tr><td>Petrol, 40 mpg</td><td class="num">161.96p/litre</td><td class="num">18.4p</td><td class="num">£1,289</td></tr>
+<tr><td>Diesel, 50 mpg</td><td class="num">193.29p/litre</td><td class="num">17.6p</td><td class="num">£1,230</td></tr>
+<tr><td>Petrol hybrid, 55 mpg</td><td class="num">161.96p/litre</td><td class="num">13.4p</td><td class="num">£937</td></tr>
+</tbody></table><p class="checked">Home rows include 10% charging losses; public rows are priced on billed kWh at 3.5 miles per kWh. Petrol and diesel are DESNZ weekly UK averages for the week of 23 November 2026, converted at 4.546 litres per gallon. Price cap from Ofgem; EV tariff rates from MoneySavingExpert (checked 17 November 2026); public rates from Zapmap's October 2026 averages.</p></div>
+
+<div class="prose">
+<p>Two things stand out. Charging overnight at home is about one ninth of the cost of petrol per mile. And rapid public charging at 23p is dearer than petrol at 18p. An EV is only cheap if most of your charging happens at home or at slower public chargers.</p>
+
+<h2>Cost per mile for popular cars</h2>
+<p>Efficiency varies a lot between models. These figures use each car's real-world consumption from EV Database, as used on our <a href="/cars/">car pages</a>. The price-cap column uses the rate that applies from 1 January 2027.</p>
+</div>
+<div class="panel scroll"><table><thead><tr><th>Car</th><th class="num">Miles per kWh</th><th class="num">EV tariff 6.66p</th><th class="num">Cap 26.32p</th><th class="num">Cap 32.69p</th><th class="num">Rapid 82p</th></tr></thead><tbody>
+<tr><td><a href="/cars/tesla-model-3/">Tesla Model 3 Long Range</a></td><td class="num">4.57</td><td class="num">1.6p</td><td class="num">6.4p</td><td class="num">8.0p</td><td class="num">18.0p</td></tr>
+<tr><td><a href="/cars/renault-5/">Renault 5 (52 kWh)</a></td><td class="num">4.03</td><td class="num">1.8p</td><td class="num">7.3p</td><td class="num">9.0p</td><td class="num">20.3p</td></tr>
+<tr><td><a href="/cars/bmw-i4/">BMW i4 eDrive40</a></td><td class="num">4.00</td><td class="num">1.9p</td><td class="num">7.3p</td><td class="num">9.1p</td><td class="num">20.5p</td></tr>
+<tr><td><a href="/cars/tesla-model-y/">Tesla Model Y Long Range</a></td><td class="num">3.85</td><td class="num">1.9p</td><td class="num">7.6p</td><td class="num">9.4p</td><td class="num">21.3p</td></tr>
+<tr><td><a href="/cars/mg4/">MG4 Long Range</a></td><td class="num">3.57</td><td class="num">2.1p</td><td class="num">8.2p</td><td class="num">10.2p</td><td class="num">23.0p</td></tr>
+<tr><td><a href="/cars/hyundai-ioniq-5/">Hyundai IONIQ 5 84 kWh</a></td><td class="num">3.44</td><td class="num">2.2p</td><td class="num">8.5p</td><td class="num">10.6p</td><td class="num">23.9p</td></tr>
+<tr><td><a href="/cars/nissan-leaf/">Nissan Leaf 40 kWh</a></td><td class="num">3.33</td><td class="num">2.2p</td><td class="num">8.8p</td><td class="num">10.9p</td><td class="num">24.6p</td></tr>
+</tbody></table><p class="checked">Home columns include 10% charging losses; the rapid column is priced on billed kWh at 82p (Zapmap, October 2026). Real-world combined consumption from EV Database. <a href="/cars/">All 25 cars</a>.</p></div>
+
+<div class="prose">
+<h2>Why your real cost per mile may differ</h2>
+<ul>
+<li><strong>Winter.</strong> Cold batteries and the heater can cut efficiency by 20–30%. A car doing 3.5 miles per kWh in summer may do 2.7 in January, lifting every figure above by about a quarter.</li>
+<li><strong>Speed.</strong> Motorway driving at 70 mph uses much more energy than town driving. Expect your long-trip cost per mile to be higher than the table.</li>
+<li><strong>Your tariff's day rate.</strong> EV tariffs are cheap overnight and dearer in the day. If part of your charging falls outside the cheap window, blend the two rates. See the <a href="/guides/british-gas-electric-driver-tariff/">British Gas EV tariff guide</a> for an example.</li>
+<li><strong>The mix of home and public charging.</strong> With 80% of charging at home at 6.66p and 20% at rapid chargers at 82p, a typical year costs about £446, or 6.4p a mile.</li>
+</ul>
+
+<h2>What January's price cap change does</h2>
+<p>Ofgem's price cap for January to March 2027 sets the electricity unit rate at 32.69p per kWh, up from 26.32p. For a car doing 3.5 miles per kWh, the cost per mile on a standard tariff rises from 8.4p to 10.4p, about £141 more a year for 7,000 miles. It is still well below petrol. Fixed EV tariffs don't follow the cap, so an overnight tariff stays near 2p a mile. The <a href="/tariffs/">EV tariff comparison</a> shows each supplier's rates side by side.</p>
+
+<h2>How to bring your cost per mile down</h2>
+<ol>
+<li><strong>Switch to an EV tariff.</strong> It is the single biggest saving, roughly 75% off home charging. Read <a href="/guides/cheapest-way-to-charge-ev-at-home/">the cheapest way to charge at home</a>.</li>
+<li><strong>Charge at home first.</strong> Keep rapid charging for long journeys.</li>
+<li><strong>Pre-heat while plugged in.</strong> It saves battery range on cold mornings.</li>
+<li><strong>Check your own numbers.</strong> Our <a href="/">EV charging cost calculator</a> works out your cost for your car, mileage and tariff, and the <a href="/guides/how-much-to-charge-electric-car-at-home/">home charging cost guide</a> gives full-charge prices.</li>
+</ol>
+<p>If you would rather have a 100% renewable supply than chase the lowest rate, Your Co-op Energy is a member-owned supplier worth comparing. Put its rate into the calculator to see the cost per mile.</p>
+<p><a class="btn quiet" href="https://www.awin1.com/cread.php?awinmid=86971&amp;awinaffid=3110068&amp;ued=https%3A%2F%2Fenergy.yourcoop.coop%2Four-tariffs%2F" rel="nofollow sponsored noopener" target="_blank">See Co-op Energy tariffs</a></p>
+</div>
+
+<h2>Questions</h2>
+<div class="prose"><details><summary>What is the cost per mile of an electric car in the UK?</summary><p>About 2p a mile charging overnight on an EV tariff, about 8.4p on the standard price cap (26.32p per kWh to 31 December 2026), and 10.4p from January on the new 32.69p cap. Public chargers cost 15p a mile on average slower chargers and 23p at rapid chargers.</p></details><details><summary>Is an electric car cheaper per mile than petrol?</summary><p>Yes, if you can charge at home. A petrol car doing 40 mpg costs about 18p a mile at 161.96p a litre. An EV on the price cap costs 8–10p and on an EV tariff about 2p. Only rapid public charging, at about 23p, is dearer than petrol.</p></details><details><summary>How do I work out my electric car&#x27;s cost per mile?</summary><p>Divide your car&#x27;s miles per kWh into your rate per kWh, then add about 10% for charging losses. For 3.5 miles per kWh at 26.32p: 26.32 ÷ 0.9 ÷ 3.5 = 8.4p a mile.</p></details><details><summary>How many miles per kWh does an electric car do?</summary><p>Most do 3 to 4.5 miles per kWh in mixed UK driving. Efficient cars such as the Tesla Model 3 manage about 4.6; larger SUVs about 3.4. Winter motorway driving can cut that by a quarter or more.</p></details><details><summary>Will the January price cap change raise my cost per mile?</summary><p>If you are on a standard variable tariff, yes. Ofgem&#x27;s cap rises to 32.69p per kWh from 1 January 2027, taking a typical EV from about 8.4p to 10.4p a mile. Fixed EV tariffs keep their rate until the fix ends.</p></details></div>
+<h2>Keep reading</h2>
+<div class="cards"><a class="card" href="/"><b>EV charging calculator →</b><span>Your car, your mileage, every tariff</span></a><a class="card" href="/cars/"><b>Cost to charge your car →</b><span>25 popular EVs</span></a><a class="card" href="/tariffs/"><b>All EV tariffs →</b><span>Side by side, peak and off-peak</span></a><a class="card" href="/guides/how-much-to-charge-electric-car-at-home/"><b>Cost to charge at home →</b><span>Full-charge and monthly costs</span></a><a class="card" href="/guides/cheapest-way-to-charge-ev-at-home/"><b>Cheapest way to charge at home →</b><span>Five ways to cut the cost</span></a></div>
+<footer><p>Estimates only. Tariff prices and eligibility change – confirm with the supplier before switching. Sources: <a href="https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges" rel="nofollow noopener" target="_blank">Ofgem price cap</a>, <a href="https://www.moneysavingexpert.com/utilities/ev-energy-tariffs/" rel="nofollow noopener" target="_blank">MoneySavingExpert</a>, <a href="https://www.zapmap.com/ev-stats/charging-price-index" rel="nofollow noopener" target="_blank">Zapmap Price Index</a>, <a href="https://www.gov.uk/government/statistics/weekly-road-fuel-prices" rel="nofollow noopener" target="_blank">DESNZ weekly road fuel prices</a>, <a href="https://ev-database.org/uk/" rel="nofollow noopener" target="_blank">EV Database</a>, checked 30 November 2026. Some links on this site may earn a commission at no cost to you; this never affects the figures.</p><p>© 2026 EV Charge Cost. Made in the UK.</p></footer>
+</div></body></html>
