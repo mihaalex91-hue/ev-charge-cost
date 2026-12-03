@@ -280,8 +280,9 @@ footer p{max-width:80ch;margin-bottom:8px}
     <a class="card" href="/tariffs/intelligent-octopus-go/"><b>Intelligent Octopus Go</b><span>Rates, hours, compatibility, who it suits</span></a>
     <a class="card" href="/tariffs/edf-goelectric/"><b>EDF GoElectric</b><span>Seven-hour window, any car or charger – and a £75 exit fee</span></a>
     <a class="card" href="/tariffs/edf-pod-power/"><b>Pod Power by EDF</b><span>6.18p overnight, the lowest rate, for Pod Point owners</span></a>
+    <a class="card" href="/tariffs/scottishpower-ev-saver/"><b>ScottishPower EV Saver</b><span>8.5p from midnight to 5am, for ScottishPower customers</span></a>
     <a class="card" href="/electricity-bill-calculator/"><b>Electricity bill calculator</b><span>Your whole bill by house size, with or without an EV</span></a>
-    <a class="card" href="/tariffs/"><b>All EV tariffs →</b><span>Nine tariffs compared side by side</span></a>
+    <a class="card" href="/tariffs/"><b>All EV tariffs →</b><span>Ten tariffs compared side by side</span></a>
   </div>
 </section>
 
@@ -358,6 +359,7 @@ const TARIFFS = [
   {id:"pod",   name:"Pod Power by EDF",        off:6.18,  peak:35.21, win:"23:00–06:00", hours:7, restricted:true, url:"https://podenergy.com/products/pod-power", cond:["Only for Pod Point charger owners (or if you buy one through Pod)","Seven-hour window for the whole home, fixed for 12 or 18 months","Day rate about 35.2p on average; check the exit fee on your quote"]},
   {id:"eon",   name:"E.ON Next Drive Smart",   off:6.50,  peak:34.32, win:"00:00–06:00 + smart slots", hours:6, smart:true, url:"https://www.eonnext.com/tariffs/next-drive/smart", cond:["Needs a supported car or charger connected to the E.ON Next Home app","Rates fixed for 12 months","No exit fee"]},
   {id:"bg",    name:"British Gas EV Power",    off:9.50,  peak:38.49, win:"00:00–05:00", hours:5, url:"https://www.britishgas.co.uk/energy/ev-tariff.html", cond:["Formerly called Electric Driver","Works with any car and charger; smart meter required","Day rate about 38.5p on average, varies by region – check your daytime usage","£100 per fuel exit fee on the current fix"]},
+  {id:"sp",    name:"ScottishPower EV Saver",  off:8.50,  peak:37.75, win:"00:00–05:00 GMT", hours:5, url:"https://www.scottishpower.co.uk/electric-vehicle/tou-tariff", cond:["Existing ScottishPower customers only: new customers join Standard Variable first, then switch online","Works with any car and charger; smart meter and Direct Debit required","Day rate about 37.75p on average; £50 per fuel exit fee"]},
   {id:"uw",    name:"Utility Warehouse EV",    off:9.00,  peak:36.41, win:"00:00–05:00 GMT", hours:5, url:"https://uw.co.uk/energy/ev-tariffs", cond:["9p with energy only; 8.5p with two UW services, 7.5p with three or more","Works with any car and charger; no exit fee","Window shifts to 01:00–06:00 in summer time"]},
   {id:"ovo",   name:"OVO Charge Anytime",      off:13.33, peak:13.33, win:"Any time, EV charging only", flat:true, hours:24, smart:true, url:"https://www.ovoenergy.com/electric-cars/charge-anytime", cond:["Cheap rate applies to the car only, not the house","Needs a compatible car or charger","Good if you can't charge overnight"]},
   {id:"custom",name:"My own rates",            off:8.00,  peak:27.00, win:"Enter your rates", hours:6},

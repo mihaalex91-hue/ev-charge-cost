@@ -112,6 +112,25 @@ TARIFFS = [
            ("Does British Gas EV Power have an exit fee?",
             "Yes. The current fixed version, which runs for about 18 months, lists a £100 per fuel exit fee (MoneySavingExpert and Selectra, November 2026). It isn't charged in the last 49 days of the fix. Some sources quote a higher fee, so check your quote."),
            ("How much would I save with British Gas EV Power?", None)]),
+ # ScottishPower EV Saver checked 3 Dec 2026: 8.5p 00:00-05:00 GMT whole home (scottishpower.co.uk/electric-vehicle/tou-tariff;
+ # 01:00-06:00 in BST on some SMETS1 meters). Existing SP customers only (new customers join Standard Variable first), DD, smart meter,
+ # not with EV Optimise. Day rate 37.75p and £50/fuel exit fee (MSE EV table; bestchargers "EV Saver Oct 27 v1", fixed to Oct 2027).
+ # MSE/bestchargers list the window as 02:00-05:00; ScottishPower's own page says midnight to 5am, which we use.
+ dict(slug="scottishpower-ev-saver", name="ScottishPower EV Saver", checked="3 December 2026", supplier="ScottishPower", off=8.50, peak=37.75, hours=5, window="00:00–05:00 GMT (01:00–06:00 in summer on some meters)",
+      url="https://www.scottishpower.co.uk/electric-vehicle/tou-tariff", smart=False, exit_fee="£50 per fuel (MoneySavingExpert); moving to another ScottishPower tariff is free",
+      eligibility="An existing ScottishPower customer paying by monthly Direct Debit with a communicating smart meter; any car and any charger. New customers join ScottishPower's Standard Variable tariff first, then switch to EV Saver in their online account",
+      peak_title="Average day rate (MoneySavingExpert); ScottishPower shows your regional rate in a quote. Checked 3 December 2026.",
+      desc="ScottishPower EV Saver: 8.5p/kWh off-peak from midnight to 5am for the whole home. Day rate about 37.75p, £50 exit fee per fuel, who can get it, what an EV driver pays per month and how it compares with EV Optimise.",
+      blurb="ScottishPower's EV tariff: 8.5p per kWh from midnight to 5am every night, for everything the house uses, with 100% renewable electricity. You have to be a ScottishPower customer first: new customers join the Standard Variable tariff, then switch to EV Saver online. The day rate is high, about 37.75p on average, so it suits homes that push most of their use into the night.",
+      facts=[("Off-peak rate","8.5p per kWh, 00:00–05:00 GMT every night, for the whole home"),
+             ("Summer time","on some older SMETS1 meters the window moves to 01:00–06:00 during British Summer Time"),
+             ("Day rate","about 37.75p per kWh on average (MoneySavingExpert); ScottishPower shows your regional rate in a quote"),
+             ("Contract","fixed; the current version runs to October 2027"),
+             ("Eligibility","an existing ScottishPower customer on monthly Direct Debit with a communicating smart meter; new customers join Standard Variable first. Any car and any charger"),
+             ("EV Optimise","ScottishPower's other option: an add-on that credits the car's smart charging down to 8p per kWh at any time except 4–8pm, on most non time-of-use tariffs. You can't have both"),
+             ("Exit fee","£50 per fuel; moving to another ScottishPower tariff is free. Some comparison sites list the window as 02:00–05:00, so check your quote")],
+      pick_note="You need to be a ScottishPower customer first.",
+      alt_note="needs you to join ScottishPower first"),
  # Utility Warehouse: variable EV tariff, 00:00-05:00 GMT; 9p (1 service) / 8.5p (2) / 7.5p (3+), no exit fee, any EV/charger
  # (uw.co.uk/energy/ev-tariffs). Peak 36.41p (MSE, which also uses the 9p one-service rate).
  dict(slug="utility-warehouse-ev", name="Utility Warehouse EV", supplier="Utility Warehouse", off=9.00, peak=36.41, hours=5, window="00:00–05:00 GMT (01:00–06:00 in summer time)",
@@ -367,7 +386,7 @@ def tariff_page(t):
         return f'<td class="num" title="{E(x.get("peak_title","Average day rate; varies by region. Checked "+TODAY+"."))}">~{pp(x["peak"])}</td>'
     rows="".join(f'<tr><td><a href="/tariffs/{x["slug"]}/">{E(x["name"])}</a></td><td class="num">{pp(x["off"])}</td>{peakcell(x)}<td class="num">{x["hours"] if x["hours"]<24 else "24"} h</td><td class="num">{gbp(monthly(ref,x))}</td></tr>' for x in sorted(TARIFFS,key=lambda x:monthly(ref,x)))
     save_q=(f"How much would I save with {name}?", f"An 8,000-mile driver in a typical 3.5 mi/kWh EV, charging at home, pays about {gbp(m)} a month for charging on {name} against {gbp(mcap)} on the price cap — around {gbp((mcap-m)*12)} a year. The rest of the house {'pays the same flat rate.' if t.get('flat') else 'pays the day rate outside the window, about '+pp(t['peak'])+' on average, which can eat into the saving if you use a lot of daytime electricity.'}")
-    faq=[(f"What is the {name} off-peak rate?", f"{pp(t['off'])} per kWh, {t['window'][:1].lower()+t['window'][1:] if not t.get('flat') else 'at any time of day for the car'}. {'Outside the window the day rate is about '+pp(t['peak'])+' per kWh on average and varies by region.' if not t.get('flat') else ''} Rates checked {TODAY}."),
+    faq=[(f"What is the {name} off-peak rate?", f"{pp(t['off'])} per kWh, {t['window'][:1].lower()+t['window'][1:] if not t.get('flat') else 'at any time of day for the car'}. {'Outside the window the day rate is about '+pp(t['peak'])+' per kWh on average and varies by region.' if not t.get('flat') else ''} Rates checked {t.get('checked',TODAY)}."),
           (f"Who can get {name}?", t["eligibility"]+"."),
           (f"Does {name} have an exit fee?", t["exit_fee"]+"."),
           save_q]
@@ -434,7 +453,7 @@ for c in cars: w(f"cars/{c['slug']}/index.html",car_page(c)); urls.append((f"car
 for t in TARIFFS: w(f"tariffs/{t['slug']}/index.html",tariff_page(t)); urls.append((f"tariffs/{t['slug']}/",0.7))
 w("cars/index.html",cars_index()); w("tariffs/index.html",tariffs_index())
 # Hand-written pages (not generated here) that belong in the sitemap; bump their date when you edit them.
-LASTMOD={"tariffs/edf-pod-power/":"2026-11-25"}
+LASTMOD={"tariffs/edf-pod-power/":"2026-11-25","tariffs/scottishpower-ev-saver/":"2026-12-03"}
 GUIDES=[("guides/cheapest-way-to-charge-ev-at-home/",0.8,"2026-11-25"),("guides/british-gas-electric-driver-tariff/",0.8,"2026-12-01"),("guides/how-much-to-charge-electric-car-at-home/",0.8,"2026-11-25"),("electricity-bill-calculator/",0.8,"2026-11-25"),("guides/cost-per-mile-electric-car/",0.8,"2026-11-30")]
 sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"  <url><loc>{SITE}/{u}</loc><lastmod>{LASTMOD.get(u,ISO)}</lastmod><changefreq>monthly</changefreq><priority>{p}</priority></url>\n" for u,p in urls)+"".join(f"  <url><loc>{SITE}/{u}</loc><lastmod>{d}</lastmod><changefreq>monthly</changefreq><priority>{p}</priority></url>\n" for u,p,d in GUIDES)+"</urlset>\n"
 w("sitemap.xml",sm)
