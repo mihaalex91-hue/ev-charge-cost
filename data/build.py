@@ -454,7 +454,7 @@ for t in TARIFFS: w(f"tariffs/{t['slug']}/index.html",tariff_page(t)); urls.appe
 w("cars/index.html",cars_index()); w("tariffs/index.html",tariffs_index())
 # Hand-written pages (not generated here) that belong in the sitemap; bump their date when you edit them.
 LASTMOD={"tariffs/edf-pod-power/":"2026-11-25","tariffs/scottishpower-ev-saver/":"2026-12-03"}
-GUIDES=[("guides/cheapest-way-to-charge-ev-at-home/",0.8,"2026-11-25"),("guides/british-gas-electric-driver-tariff/",0.8,"2026-12-01"),("guides/how-much-to-charge-electric-car-at-home/",0.8,"2026-11-25"),("electricity-bill-calculator/",0.8,"2026-11-25"),("guides/cost-per-mile-electric-car/",0.8,"2026-11-30")]
+GUIDES=[("guides/cheapest-way-to-charge-ev-at-home/",0.8,"2026-11-25"),("guides/british-gas-electric-driver-tariff/",0.8,"2026-12-01"),("guides/how-much-to-charge-electric-car-at-home/",0.8,"2026-11-25"),("electricity-bill-calculator/",0.8,"2026-11-25"),("guides/cost-per-mile-electric-car/",0.8,"2026-11-30"),("guides/best-ev-tariffs-uk/",0.8,"2026-12-07")]
 sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+"".join(f"  <url><loc>{SITE}/{u}</loc><lastmod>{LASTMOD.get(u,ISO)}</lastmod><changefreq>monthly</changefreq><priority>{p}</priority></url>\n" for u,p in urls)+"".join(f"  <url><loc>{SITE}/{u}</loc><lastmod>{d}</lastmod><changefreq>monthly</changefreq><priority>{p}</priority></url>\n" for u,p,d in GUIDES)+"</urlset>\n"
 w("sitemap.xml",sm)
 print(f"built {len(cars)} car pages, {len(TARIFFS)} tariff pages, 2 index pages, sitemap with {len(urls)} URLs")
